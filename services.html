@@ -1,0 +1,495 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional swimming pool heating systems services in Miami. Expert installation, maintenance, and upgrades for solar pool heating solutions.">
+  <meta name="keywords" content="swimming pool heating systems, pool heating systems, solar pool heating Miami, best solar pool heater installation Miami">
+  <title>Professional Swimming Pool Heating Systems Services — Joe Solar Pool Heating Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: static;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+    }
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '3f743443-a546-4f4f-84eb-21177d8815ec',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>Happily created by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a></p>
+</div>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand">
+        <a href="/" class="logo-link">
+          <img src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-logo.webp" alt="joe solar pool heating solutions" class="logo" />
+        </a>
+      </div>
+      
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+      </button>
+      
+      <button class="phone-header-btn" aria-label="Call us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </button>
+      
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="/services">Services</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+      
+      <div class="nav-cta-container">
+        <li class="nav-cta-item">
+          <a href="/contact" class="nav-cta-btn">Contact</a>
+        </li>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Swimming Pool Heating Systems Tailored to Your Needs</h1>
+      <h3>Comprehensive solar pool heating Miami services for residential properties</h3>
+    </div>
+  </section>
+
+  <section class="services-detailed">
+    <div class="container">
+      <div class="service-detail">
+        <div class="service-detail-content">
+          <h2>Solar Pool Heater Installation</h2>
+          <p>Our solar pool heater installation service is recognized as the best solar pool heater installation Miami homeowners can trust. We specialize in designing and installing custom swimming pool heating systems that perfectly match your pool's dimensions, location, and heating requirements. Each installation begins with a comprehensive site assessment where our certified technicians evaluate your roof structure, sun exposure patterns, and existing pool equipment.</p>
+          <p>The installation process for our pool heating systems typically takes 1-2 days, depending on system complexity. We use only premium-grade solar collectors that are specifically engineered for Florida's climate, ensuring maximum heat absorption and durability against UV exposure and salt air. Our team carefully positions each panel to optimize solar gain throughout the day, maximizing your system's efficiency and heating capacity.</p>
+          <p>What sets our solar pool heating Miami installations apart is our attention to detail and commitment to quality. We integrate seamlessly with your existing pool pump and filtration system, adding automated controls that allow you to set your desired temperature and let the system maintain it automatically. All installations include comprehensive testing, a detailed walkthrough of system operation, and a full warranty on parts and labor.</p>
+        </div>
+        <div class="service-detail-image">
+          <img data-placeholder="service-4" data-context="Detailed view of solar pool heating panels being installed on residential roof by professional technician, showing mounting brackets and connection pipes" src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-service-service-4.webp" alt="Professional solar pool heater installation process" class="service-img">
+        </div>
+      </div>
+
+      <div class="service-detail reverse">
+        <div class="service-detail-image">
+          <img data-placeholder="service-5" data-context="Technician using diagnostic equipment to test solar pool heating system performance, digital temperature gauges and control panel visible" src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-service-service-5.webp" alt="Pool heating system maintenance and diagnostics" class="service-img">
+        </div>
+        <div class="service-detail-content">
+          <h2>System Maintenance &amp; Repair</h2>
+          <p>Regular maintenance is essential to keep your swimming pool heating systems operating at peak efficiency. Our comprehensive maintenance program includes annual inspections, cleaning of solar collectors, checking all connections and seals, and testing system controls. We identify and address potential issues before they become costly problems, ensuring your pool heating systems deliver consistent performance year after year.</p>
+          <p>When repairs are needed, our experienced technicians respond quickly with fully stocked service vehicles. We handle everything from minor valve replacements to complete system diagnostics and major component repairs. Common issues we address include pump malfunctions, sensor failures, valve leaks, and controller problems. Most repairs are completed the same day, minimizing disruption to your pool enjoyment.</p>
+          <p>Our maintenance plans are designed specifically for solar pool heating Miami conditions, accounting for the unique challenges posed by South Florida's weather. We recommend annual service visits before the peak swimming season to ensure your system is ready when you need it most. Maintenance customers receive priority scheduling, discounted service rates, and extended warranty coverage on repairs.</p>
+        </div>
+      </div>
+
+      <div class="service-detail">
+        <div class="service-detail-content">
+          <h2>System Upgrades &amp; Retrofits</h2>
+          <p>If you currently have an outdated electric or gas pool heater, upgrading to modern pool heating systems powered by solar energy can dramatically reduce your operating costs while improving performance. Our retrofit service specializes in converting traditional heating systems to efficient solar pool heating Miami solutions. We work with all major pool equipment brands and can integrate solar heating with your existing setup.</p>
+          <p>The upgrade process begins with evaluating your current system and identifying the best approach for conversion. In many cases, we can reuse existing plumbing and electrical connections, reducing installation time and cost. We'll remove your old heater and install a complete solar heating system, including collectors, valves, controllers, and sensors. The result is a modern swimming pool heating systems setup that operates virtually free once installed.</p>
+          <p>Upgrading to solar offers immediate benefits beyond cost savings. You'll enjoy quieter operation with no combustion noise, eliminate the need for gas lines or high-voltage electrical connections, and reduce your home's carbon footprint significantly. Most Miami homeowners see a return on investment within 3-5 years through reduced energy bills, and the systems typically last 15-20 years with minimal maintenance.</p>
+        </div>
+        <div class="service-detail-image">
+          <img data-placeholder="service-6" data-context="Side-by-side comparison showing old gas pool heater next to new solar pool heating system installation, highlighting the upgrade transformation" src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-service-service-6.webp" alt="Pool heating system upgrade and retrofit service" class="service-img">
+        </div>
+      </div>
+
+      <div class="service-detail reverse">
+        <div class="service-detail-image">
+          <img data-placeholder="service-7" data-context="Engineer reviewing custom solar pool heating system design blueprints on tablet, showing technical diagrams and specifications" src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-service-service-7.webp" alt="Custom pool heating system design consultation" class="service-img">
+        </div>
+        <div class="service-detail-content">
+          <h2>Custom System Design</h2>
+          <p>Every property is unique, which is why we offer custom design services for all our pool heating systems installations. Our engineering team uses advanced software to model your specific site conditions, including roof orientation, shading patterns, pool size, and desired temperature ranges. This allows us to design a system that delivers optimal performance while maximizing aesthetic appeal and property value.</p>
+          <p>During the design phase, we consider factors that many installers overlook. We analyze your pool's heat loss characteristics based on its surface area, depth, and exposure to wind. We calculate precise collector sizing to ensure adequate heating capacity without over-building the system. We also plan for future needs, such as spa additions or pool expansions, ensuring your swimming pool heating systems can grow with your requirements.</p>
+          <p>Our custom designs for solar pool heating Miami projects incorporate the latest technology in solar thermal collectors, automated controls, and energy-efficient circulation pumps. We provide detailed 3D renderings showing exactly how your system will look once installed, along with projected energy savings and payback calculations. This comprehensive approach ensures you make an informed decision and get a system perfectly tailored to your needs.</p>
+        </div>
+      </div>
+
+      <div class="service-detail">
+        <div class="service-detail-content">
+          <h2>Pool Heating Consultations</h2>
+          <p>Not sure which pool heating systems solution is right for your property? Our free consultation service provides expert guidance without any obligation. We'll visit your home, assess your pool and property, and discuss your heating goals and budget. This personalized approach ensures you understand all available options and can make the best decision for your situation.</p>
+          <p>During consultations, we answer all your questions about solar pool heating Miami technology, costs, maintenance requirements, and expected performance. We'll show you examples of similar installations we've completed in your area and can connect you with satisfied customers who can share their experiences. Our goal is to educate you thoroughly so you feel confident in your investment decision.</p>
+          <p>The consultation includes a detailed written proposal outlining system specifications, installation timeline, costs, and projected savings. We'll explain available financing options, tax incentives, and utility rebates that may apply to your swimming pool heating systems installation. There's no pressure and no sales tactics—just honest, professional advice from Miami's trusted pool heating experts.</p>
+        </div>
+        <div class="service-detail-image">
+          <img data-placeholder="service-8" data-context="Professional consultant meeting with homeowners by poolside, showing solar heating system samples and discussing installation options" src="assets/joe-solar-pool-heating-solutions-solar-energy-pool-heating-service-service-8.webp" alt="Pool heating consultation service" class="service-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-features">
+    <div class="container">
+      <h2>Why Our Pool Heating Systems Stand Out</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Certified Technicians</h3>
+          <p>All our installers are factory-certified and continuously trained on the latest swimming pool heating systems technology and best practices.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-tools"></i>
+          <h3>Premium Equipment</h3>
+          <p>We use only top-tier components designed specifically for solar pool heating Miami applications, ensuring longevity and performance.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-clock"></i>
+          <h3>Fast Installation</h3>
+          <p>Most pool heating systems installations are completed in 1-2 days with minimal disruption to your daily routine or pool use.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-headset"></i>
+          <h3>Ongoing Support</h3>
+          <p>Our relationship doesn't end at installation. We provide lifetime technical support and maintenance services for all our customers.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-money-bill-wave"></i>
+          <h3>Transparent Pricing</h3>
+          <p>No hidden fees or surprise charges. We provide detailed, itemized quotes so you know exactly what you're paying for.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-award"></i>
+          <h3>Industry-Leading Warranties</h3>
+          <p>Our swimming pool heating systems come with comprehensive warranties covering both parts and labor for your peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to Upgrade Your Pool Heating?</h2>
+      <p>Experience the best solar pool heater installation Miami has to offer. Contact us today for a free consultation and discover how our swimming pool heating systems can transform your pool experience while saving you money.</p>
+      <a href="/contact" class="btn-primary">Schedule Your Free Consultation</a>
+    </div>
+  </section>
+
+  <a href="https://wa.me/[whatsapp_handle]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 joe solar pool heating solutions. All rights reserved.</p>
+          </div>
+          <div class="footer-social"><a href="https://facebook.com/[facebook_handle]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com/[instagram_handle]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="privacy.html" aria-label="Privacy Policy">
+              Privacy Policy
+            </a>
+            <span class="separator">|</span>
+            <a href="accessibility.html" aria-label="Accessibility">
+              Accessibility
+            </a>
+            <span class="separator">|</span>
+            <a href="terms.html" aria-label="Terms & Conditions">
+              Terms & Conditions
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>Generated by <a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Zappy</a></p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = '3f743443-a546-4f4f-84eb-21177d8815ec';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          header.style.display = 'block';
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+    <script src="script.js"></script>
+</body></html>

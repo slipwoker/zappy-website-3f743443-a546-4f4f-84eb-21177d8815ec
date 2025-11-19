@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joe-solar-pool-heating-solutions-3f743443.zappy5.app/sitemap.xml
